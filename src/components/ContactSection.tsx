@@ -9,13 +9,16 @@ import {
   X,
 } from 'lucide-react'
 import { useEffect, useState, type FormEvent } from 'react'
+import {
+  FACTORY_ADDRESS,
+  FACTORY_NAME,
+  GOOGLE_MAPS_NAV_URL,
+  LINE_OFFICIAL_URL,
+} from '../config/site'
 import type { ProjectItem } from '../data/projects'
 
-export const LINE_OFFICIAL_URL = 'https://line.me/R/ti/p/@014fzieg'
-export const FACTORY_NAME = '台茂商品櫥'
-export const FACTORY_ADDRESS = '台南市永康區四維街219號'
-export const GOOGLE_MAPS_NAV_URL =
-  'https://www.google.com/maps/dir/?api=1&destination=%E5%8F%B0%E8%8C%82%E5%95%86%E5%93%81%E6%AB%A5+%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E5%9B%9B%E7%B6%AD%E8%A1%97219%E8%99%9F'
+export { FACTORY_ADDRESS, FACTORY_NAME, GOOGLE_MAPS_NAV_URL, LINE_OFFICIAL_URL }
+
 const GOOGLE_MAPS_EMBED_URL =
   'https://maps.google.com/maps?q=%E5%8F%B0%E8%8C%82%E5%95%86%E5%93%81%E6%AB%A5+%E5%8F%B0%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E5%9B%9B%E7%B6%AD%E8%A1%97219%E8%99%9F&t=&z=16&ie=UTF8&iwloc=&output=embed'
 
