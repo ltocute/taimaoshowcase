@@ -209,9 +209,9 @@ export function ContactSection({
                     href={LINE_OFFICIAL_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 border border-[#1A1A1A] bg-[#FAF9F6] px-5 py-3 text-xs tracking-wider text-[#1C1C1C] transition-colors hover:bg-[#1A1A1A] hover:text-[#FAF9F6] sm:text-sm"
+                    className="btn-line-cta inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-xs font-bold tracking-wider text-white sm:text-sm"
                   >
-                    <MessageCircle className="h-4 w-4" />
+                    <MessageCircle className="h-4 w-4 fill-current" />
                     <span>前往 LINE 傳送</span>
                   </a>
 
@@ -357,11 +357,11 @@ export function ContactSection({
                 href={LINE_OFFICIAL_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-5 inline-flex w-full items-center justify-center gap-2 border border-[#1A1A1A] bg-[#1A1A1A] px-6 py-3.5 text-sm tracking-wider text-[#FAF9F6] transition-colors hover:border-[#3E2C23] hover:bg-[#3E2C23]"
+                className="btn-line-cta mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full px-8 py-4 text-base font-bold tracking-wider whitespace-nowrap text-white sm:text-lg"
               >
-                <MessageCircle className="h-4 w-4 shrink-0" />
-                <span>立即開啟 LINE 線上估價</span>
-                <ArrowUpRight className="h-4 w-4 shrink-0" />
+                <MessageCircle className="h-5 w-5 shrink-0 fill-current" />
+                <span>LINE 傳圖免費估價</span>
+                <ArrowUpRight className="h-5 w-5 shrink-0" />
               </a>
             </div>
           </div>

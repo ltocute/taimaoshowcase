@@ -59,7 +59,7 @@ export function ProjectLightbox({
       role="dialog"
       aria-modal="true"
       aria-labelledby="lightbox-project-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#1C1C1C]/75 p-3 sm:p-6 lg:p-8"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-[#1C1C1C]/75 p-3 sm:p-6 lg:p-8"
       onClick={onClose}
     >
       <div

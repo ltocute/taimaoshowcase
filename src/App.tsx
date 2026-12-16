@@ -42,7 +42,7 @@ export function App() {
         />
       </main>
 
-      <footer className="bg-[#F2EFE9] pt-8 pb-24">
+      <footer className="bg-[#F2EFE9] pt-8 pb-32">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-center text-xs tracking-wider text-[#5C5C5C] sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <p className="leading-relaxed">
             <span>{FACTORY_NAME}｜</span>

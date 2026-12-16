@@ -33,18 +33,18 @@ export function HeroSection() {
             </p>
 
             {/* 主要與次要按鈕 */}
-            <div className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:items-center sm:gap-3.5">
+            <div className="mt-8 flex flex-col gap-3.5 sm:mt-9 sm:flex-row sm:items-center sm:gap-4">
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center gap-2.5 border border-[#3E2C23] bg-[#3E2C23] px-7 py-3.5 text-sm tracking-wider text-[#FAF9F6] transition-colors hover:border-[#1A1A1A] hover:bg-[#1A1A1A]"
+                className="btn-line-cta inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-base font-bold tracking-wider whitespace-nowrap text-white sm:text-lg"
               >
-                <MessageCircle className="h-4 w-4 shrink-0" />
+                <MessageCircle className="h-5 w-5 shrink-0 fill-current" />
                 <span>LINE 傳圖免費估價</span>
               </a>
 
               <a
                 href="#portfolio"
-                className="inline-flex items-center justify-center gap-2 border border-[#1A1A1A] bg-transparent px-7 py-3.5 text-sm tracking-wider text-[#1C1C1C] transition-colors hover:bg-[#F2EFE9]"
+                className="inline-flex items-center justify-center gap-2 border border-[#1A1A1A] bg-transparent px-7 py-4 text-sm tracking-wider text-[#1C1C1C] transition-colors hover:bg-[#F2EFE9]"
               >
                 <span>瀏覽實績作品</span>
                 <ArrowDownRight className="h-4 w-4 shrink-0" />
